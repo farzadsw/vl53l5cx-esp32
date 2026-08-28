@@ -1,0 +1,14 @@
+# Virtualenv built by setup_venv.sh
+.venv/
+
+# CSV captures written by the viewer's "Log to CSV" button
+tof_*.csv
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Arduino IDE build output
+build/
+*.hex
+*.elf

@@ -1,0 +1,13 @@
+# Runtime dependencies for tof_viewer.py
+numpy>=1.24
+pyqtgraph>=0.13
+pyserial>=3.5
+
+# Qt binding. PyQt5 ships manylinux wheels with Qt bundled, so no system Qt
+# packages are needed. The viewer uses unscoped enums (Qt.Horizontal), which
+# PyQt6 removed, so stay on 5.x here.
+PyQt5>=5.15.9
+
+# Needed by pyqtgraph.opengl for the 3D point cloud pane. Without it the
+# viewer still runs, but falls back to the 2D pane only.
+PyOpenGL>=3.1.7
